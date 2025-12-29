@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Destructible
+  - Platform
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Ground
+  - Destructible
+  - Projectile
+  - Player
+  - Enemy
+  - Platform
+  - Tablet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 'Background '
+    uniqueID: 3411657069
+    locked: 0
+  - name: 'Midground '
+    uniqueID: 2377964571
+    locked: 0
+  - name: Foreground
+    uniqueID: 714174047
+    locked: 0
+  - name: Player
+    uniqueID: 1459612237
+    locked: 0
+  - name: Effects
+    uniqueID: 3686531535
+    locked: 0
+  - name: UI
+    uniqueID: 1692874881
+    locked: 0
